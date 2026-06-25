@@ -1,0 +1,1514 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>港三 + 港科广 AI/CS 授课硕士兜底对照 | 27Fall</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #16211d;
+      --muted: #637168;
+      --line: #dce4dc;
+      --paper: #f6f4ed;
+      --panel: #fffdf7;
+      --accent: #0f6b58;
+      --accent-2: #b84e2e;
+      --accent-3: #2c5c94;
+      --soft: #e8f0e8;
+      --warn: #fff0df;
+      --shadow: 0 18px 48px rgba(27, 43, 35, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background:
+        linear-gradient(135deg, rgba(15, 107, 88, 0.08), transparent 36rem),
+        linear-gradient(320deg, rgba(184, 78, 46, 0.08), transparent 34rem),
+        var(--paper);
+      color: var(--ink);
+      line-height: 1.58;
+    }
+
+    a { color: var(--accent-3); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+    .page {
+      width: min(1180px, calc(100% - 160px));
+      margin: 0 auto;
+      padding: 28px 0 72px;
+    }
+
+    .content {
+      min-width: 0;
+    }
+
+    .view {
+      display: none !important;
+    }
+
+    .view.is-active {
+      display: block !important;
+    }
+
+    header.view.is-active,
+    .summary-grid.view.is-active {
+      display: grid !important;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.7fr);
+      gap: 28px;
+      align-items: end;
+      padding: 26px 0 30px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      width: fit-content;
+      border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+      background: rgba(255, 253, 247, 0.76);
+      padding: 7px 10px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      margin: 18px 0 14px;
+      font-size: clamp(34px, 6vw, 62px);
+      line-height: 1.04;
+      letter-spacing: 0;
+      max-width: 920px;
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 820px;
+    }
+
+    .brief {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .brief strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    .brief p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 8px 0 22px;
+    }
+
+    .metric {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 12px 14px;
+      min-height: 82px;
+    }
+
+    .metric .value {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--accent);
+    }
+
+    .metric .label {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    section {
+      margin-top: 34px;
+      scroll-margin-top: 22px;
+    }
+
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: end;
+      margin: 0 0 14px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 620px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      background: var(--panel);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1040px;
+    }
+
+    th, td {
+      padding: 14px 13px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    th {
+      position: sticky;
+      top: 0;
+      background: #eaf1e8;
+      color: #24342d;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0;
+      z-index: 1;
+    }
+
+    td.program {
+      min-width: 230px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+      border: 1px solid var(--line);
+      background: var(--soft);
+      color: var(--accent);
+      padding: 2px 7px;
+      margin: 0 4px 4px 0;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .tag.hot {
+      background: var(--warn);
+      color: var(--accent-2);
+      border-color: #f0cdb9;
+    }
+
+    .course-layout {
+      display: block;
+    }
+
+    .side-nav {
+      position: fixed;
+      top: 18px;
+      bottom: 18px;
+      left: 16px;
+      z-index: 40;
+      width: 304px;
+      overflow: auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 44px rgba(27, 43, 35, 0.18);
+      padding: 12px;
+      transform: translateX(calc(-100% - 24px));
+      transition: transform 180ms ease;
+      scrollbar-width: thin;
+    }
+
+    body.nav-open .side-nav {
+      transform: translateX(0);
+    }
+
+    .nav-toggle {
+      appearance: none;
+      position: fixed;
+      top: 22px;
+      left: 22px;
+      z-index: 50;
+      width: 36px;
+      height: 36px;
+      border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line));
+      border-radius: 8px;
+      background: rgba(255, 253, 247, 0.78);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      line-height: 1;
+      margin: 0;
+      box-shadow: 0 5px 14px rgba(27, 43, 35, 0.08);
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-toggle:hover {
+      background: #e1ece2;
+    }
+
+    .nav-toggle .icon {
+      width: 19px;
+      height: 19px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .nav-toggle .icon-close {
+      display: none;
+    }
+
+    body.nav-open .nav-toggle .icon-sidebar {
+      display: none;
+    }
+
+    body.nav-open .nav-toggle .icon-close {
+      display: block;
+    }
+
+    .nav-drawer-content {
+      opacity: 1;
+      pointer-events: auto;
+      transition: none;
+      padding-top: 44px;
+    }
+
+    .nav-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      background: rgba(22, 33, 29, 0.22);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease;
+    }
+
+    body.nav-open .nav-backdrop {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .side-title {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0;
+      margin: 0 0 8px;
+    }
+
+    .page-link,
+    .nav-link {
+      display: block;
+      color: var(--ink);
+      text-decoration: none;
+      border-left: 4px solid transparent;
+      padding: 10px 10px 10px 12px;
+      margin: 2px 0;
+      background: transparent;
+    }
+
+    .page-link {
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .nav-group-label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      margin: 14px 0 6px;
+      padding-left: 16px;
+    }
+
+    .page-link:hover,
+    .page-link.active,
+    .nav-link:hover,
+    .nav-link.active {
+      border-left-color: var(--accent);
+      background: #eef4ef;
+    }
+
+    .page-link.active,
+    .nav-link.active {
+      color: var(--accent);
+    }
+
+    .nav-main {
+      display: block;
+      font-size: 14px;
+      font-weight: 850;
+      line-height: 1.25;
+    }
+
+    .nav-sub {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+      margin-top: 3px;
+    }
+
+    .programs {
+      min-width: 0;
+    }
+
+    .program-panel {
+      display: none;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: 0 10px 28px rgba(27, 43, 35, 0.06);
+    }
+
+    .program-panel.is-active {
+      display: block;
+    }
+
+    .program-head {
+      padding: 18px 18px 16px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: center;
+      background: #fffefa;
+    }
+
+    .summary-name {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-weight: 850;
+      font-size: 18px;
+    }
+
+    .summary-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .detail-body {
+      border-top: 1px solid var(--line);
+      padding: 18px;
+      display: grid;
+      grid-template-columns: 320px minmax(0, 1fr);
+      gap: 22px;
+    }
+
+    .fact-list {
+      display: grid;
+      gap: 10px;
+      align-content: start;
+    }
+
+    .fact {
+      border-left: 4px solid var(--accent);
+      background: #f7faf5;
+      padding: 10px 12px;
+    }
+
+    .fact span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 2px;
+    }
+
+    .fact strong {
+      font-size: 15px;
+    }
+
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .course-box {
+      border: 1px solid var(--line);
+      background: #fffefa;
+      padding: 13px;
+    }
+
+    .course-box h3 {
+      margin: 0 0 8px;
+      font-size: 14px;
+      color: var(--accent);
+      letter-spacing: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 19px;
+    }
+
+    li { margin: 4px 0; }
+
+    .en {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.4;
+      margin-top: 1px;
+    }
+
+    .source-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--line);
+      font-size: 13px;
+    }
+
+    .source-list a {
+      background: #eef4f8;
+      border: 1px solid #d4e3ec;
+      padding: 5px 8px;
+      text-decoration: none;
+    }
+
+    .callout {
+      border: 1px solid #ead3b9;
+      background: #fff7ec;
+      padding: 16px;
+      color: #563a24;
+      margin-top: 18px;
+    }
+
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+
+    @media (max-width: 920px) {
+      .page {
+        width: min(100% - 24px, 1180px);
+        margin: 0 auto;
+        padding-top: 10px;
+      }
+
+      header,
+      .detail-body {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        padding: 8px 0 20px;
+      }
+
+      .eyebrow {
+        margin-left: 46px;
+      }
+
+      header,
+      section {
+        scroll-margin-top: 18px;
+      }
+
+      .side-nav {
+        top: 10px;
+        bottom: 10px;
+        left: 10px;
+        width: min(82vw, 306px);
+        transform: translateX(calc(-100% - 18px));
+      }
+
+      body.nav-open .side-nav {
+        transform: translateX(0);
+      }
+
+      .nav-toggle {
+        top: 12px;
+        right: auto;
+        bottom: auto;
+        left: 12px;
+        width: 34px;
+        height: 34px;
+      }
+
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+      }
+
+      .metric {
+        min-height: 72px;
+        padding: 10px;
+      }
+
+      .metric .value {
+        font-size: 22px;
+      }
+
+      .metric .label {
+        font-size: 11px;
+      }
+
+      .course-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .program-head {
+        grid-template-columns: 1fr;
+      }
+
+      .summary-meta {
+        justify-content: flex-start;
+      }
+
+      .section-title {
+        display: block;
+        margin-bottom: 12px;
+      }
+
+      .view-overview,
+      .view-program {
+        padding-top: 0;
+      }
+
+      .section-title h2 {
+        font-size: 28px;
+        line-height: 1.1;
+        margin-bottom: 8px;
+        min-height: 36px;
+        padding-left: 46px;
+        display: flex;
+        align-items: center;
+      }
+
+      .section-title .note {
+        font-size: 13px;
+        line-height: 1.5;
+        max-width: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .page {
+        width: min(100% - 20px, 1180px);
+        margin: 0 auto;
+        padding-top: 10px;
+      }
+
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      section {
+        margin-top: 0;
+      }
+
+      .section-title h2 {
+        font-size: 24px;
+      }
+
+      .metric .value {
+        font-size: 21px;
+      }
+
+      .table-wrap {
+        overflow: visible;
+        border: 0;
+        background: transparent;
+      }
+
+      table {
+        min-width: 0;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tbody,
+      tr,
+      td {
+        display: block;
+        width: 100%;
+      }
+
+      tr {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        margin: 0 0 9px;
+      }
+
+      td {
+        position: relative;
+        min-height: 44px;
+        padding: 8px 10px 8px 88px;
+        border-bottom: 1px solid var(--line);
+        font-size: 13px;
+      }
+
+      td:last-child {
+        border-bottom: 0;
+      }
+
+      td::before {
+        position: absolute;
+        top: 8px;
+        left: 10px;
+        width: 66px;
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 800;
+        line-height: 1.35;
+      }
+
+      td:nth-child(1)::before { content: "项目"; }
+      td:nth-child(2)::before { content: "定位"; }
+      td:nth-child(3)::before { content: "学费"; }
+      td:nth-child(4)::before { content: "学制"; }
+      td:nth-child(5)::before { content: "语言"; }
+      td:nth-child(6)::before { content: "时间"; }
+      td:nth-child(7)::before { content: "建议"; }
+
+      td.program {
+        min-width: 0;
+        padding: 11px 12px;
+        font-size: 15px;
+      }
+
+      td.program::before {
+        position: static;
+        display: block;
+        width: auto;
+        margin-bottom: 3px;
+      }
+
+      h1 { font-size: 34px; }
+      .lead { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">
+      <svg class="icon icon-sidebar" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="4.5" y="5" width="15" height="14" rx="2"></rect>
+        <path d="M9.5 5v14"></path>
+        <path d="M13 9h3.5"></path>
+        <path d="M13 12h3.5"></path>
+        <path d="M13 15h3.5"></path>
+      </svg>
+      <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7 7l10 10"></path>
+        <path d="M17 7L7 17"></path>
+      </svg>
+    </button>
+    <aside class="side-nav" aria-label="整页导航">
+      <div class="nav-drawer-content">
+        <div class="side-title">整页导航</div>
+        <a class="page-link active" href="#home" data-view-target="home" aria-current="page">首页</a>
+        <a class="page-link" href="#overview" data-view-target="overview">速览表</a>
+        <a class="page-link" href="#course-detail" data-view-target="program">项目课程</a>
+        <div class="nav-group-label">项目课程</div>
+        <a class="nav-link active" href="#hkust-ai" data-program-target="hkust-ai" aria-current="true">
+          <span class="nav-main">HKUST MSc AI</span>
+          <span class="nav-sub">HK$400,000 · 1 年 · 30 学分</span>
+        </a>
+        <a class="nav-link" href="#hku-ai" data-program-target="hku-ai">
+          <span class="nav-main">HKU MSc AI</span>
+          <span class="nav-sub">HK$390,000 · 1.5 年 · 72 学分</span>
+        </a>
+        <a class="nav-link" href="#cuhk-ai" data-program-target="cuhk-ai">
+          <span class="nav-main">CUHK MSc AI</span>
+          <span class="nav-sub">HK$380,000 · 1.5 年 · 27 学分</span>
+        </a>
+        <a class="nav-link" href="#hkustgz-dcai" data-program-target="hkustgz-dcai">
+          <span class="nav-main">HKUST(GZ) DCAI</span>
+          <span class="nav-sub">RMB 398,000 · 2 年 · 39 学分</span>
+        </a>
+        <a class="nav-link" href="#hku-cs" data-program-target="hku-cs">
+          <span class="nav-main">HKU MSc CS</span>
+          <span class="nav-sub">HK$334,800+ · 1 年 · 按方向</span>
+        </a>
+        <a class="nav-link" href="#cuhk-cs" data-program-target="cuhk-cs">
+          <span class="nav-main">CUHK MSc CS</span>
+          <span class="nav-sub">HK$264,000 · 1 年 · 24 学分</span>
+        </a>
+        <a class="nav-link" href="#hkust-it" data-program-target="hkust-it">
+          <span class="nav-main">HKUST MSc IT</span>
+          <span class="nav-sub">HK$300,000 · 1 年 · 30 学分</span>
+        </a>
+      </div>
+    </aside>
+    <div class="nav-backdrop" aria-hidden="true"></div>
+
+    <div class="content">
+    <header id="top" class="view view-home is-active">
+      <div>
+        <div class="eyebrow">27Fall 兜底申请 · AI / CS 授课硕士</div>
+        <h1>港三 + 港科广 AI/CS 项目对照</h1>
+        <p class="lead">覆盖前面讨论的 4 个 AI 主申项目和 3 个传统 CS 兜底项目：课程结构、学费、学制、语言门槛与 27Fall 申请时间口径。信息最后核验：2026-06-24。</p>
+      </div>
+      <aside class="brief">
+        <strong>使用口径</strong>
+        <p>27Fall 具体轮次多数官网尚未公布；页面中的 27Fall 时间按最近一届已公布轮次顺延估算，并在提交前以学校 2027/28 页面和 offer 为准。</p>
+        <p>语言要求写的是学校最低线；实际录取，尤其南大 CS 背景申请 AI/CS 热门项目，建议 IELTS 7.0 / TOEFL 95+ 更稳。</p>
+      </aside>
+    </header>
+
+    <div class="summary-grid view view-home is-active" aria-label="overview metrics">
+      <div class="metric">
+        <div class="value">7</div>
+        <div class="label">覆盖项目</div>
+      </div>
+      <div class="metric">
+        <div class="value">HK$264k</div>
+        <div class="label">最低学费：CUHK CS</div>
+      </div>
+      <div class="metric">
+        <div class="value">1-2年</div>
+        <div class="label">全日制学制范围</div>
+      </div>
+      <div class="metric">
+        <div class="value">10-12月</div>
+        <div class="label">关键提交窗口</div>
+      </div>
+    </div>
+
+    <section id="overview" class="view view-overview">
+      <div class="section-title">
+        <h2>速览表</h2>
+        <div class="note">学费为最新官网已列金额，主要对应 2026/27 intake；27Fall 可能调整。</div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>项目</th>
+              <th>定位</th>
+              <th>学费</th>
+              <th>学制</th>
+              <th>最低语言要求</th>
+              <th>27Fall 时间口径</th>
+              <th>兜底建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="program">HKUST MSc Artificial Intelligence</td>
+              <td><span class="tag hot">AI 主申</span>科大 CSE 下的 AI 授课硕士，课程更工程化。</td>
+              <td>HK$400,000</td>
+              <td>全日制 1 年；兼读 2 年</td>
+              <td>TOEFL iBT 80/4.5 口径；或 IELTS 6.5 且单项 5.5</td>
+              <td>官网尚未放 27Fall；参考上一届：11/1、1/1、3/1 三轮。</td>
+              <td>考研前优先 11 月第一轮。</td>
+            </tr>
+            <tr>
+              <td class="program">HKU MSc Artificial Intelligence</td>
+              <td><span class="tag hot">AI 主申</span>港大跨数学、统计、计算机的 AI 项目。</td>
+              <td>HK$390,000</td>
+              <td>全日制 1.5 年</td>
+              <td>TOEFL iBT 80；或 IELTS 6.0 且单项 5.5</td>
+              <td>官网尚未放 27Fall；参考上一届：9/22 开放，12/1 主轮，2/9 clearing。</td>
+              <td>12 月主轮前提交，别拖到 clearing。</td>
+            </tr>
+            <tr>
+              <td class="program">CUHK MSc Artificial Intelligence</td>
+              <td><span class="tag hot">AI 主申</span>中大工程学院 AI 项目，课程广且偏应用。</td>
+              <td>HK$380,000</td>
+              <td>全日制 1.5 年；兼读 3 年</td>
+              <td>TOEFL iBT 79；或 IELTS 6.5；或 GMAT Verbal 21/78</td>
+              <td>官网尚未放 27Fall；参考上一届：10/6、11/17、12/29、2/26。</td>
+              <td>10 月第一轮性价比高。</td>
+            </tr>
+            <tr>
+              <td class="program">HKUST(GZ) MSc Data-Centric AI Technology</td>
+              <td><span class="tag hot">AI 主申</span>港科广，强行业项目/实习导向。</td>
+              <td>RMB 398,000</td>
+              <td>全日制 2 年；兼读 3 年</td>
+              <td>TOEFL / IELTS 要求同港科广 FYTGS；常用线为 IELTS 6.5 且单项 5.5，或 TOEFL iBT 80/4.5 口径。</td>
+              <td>官网尚未放 27Fall；上一届 7 月开放，中国学生可到次年 7 月中，但滚动录取。</td>
+              <td>9-11 月交更适合兜底，不要等最终截止。</td>
+            </tr>
+            <tr>
+              <td class="program">HKU MSc Computer Science</td>
+              <td><span class="tag">传统 CS</span>General / Cyber Security / Financial Computing / Multimedia；另有 AI &amp; Decentralized stream。</td>
+              <td>General 等 non-local HK$334,800；AI &amp; Decentralized HK$375,000</td>
+              <td>全日制 1 年；兼读 2 年</td>
+              <td>TOEFL iBT 80；或 IELTS 6.0 且单项 5.5</td>
+              <td>官网尚未放 27Fall；参考上一届：12/1 主轮，4/30 clearing。</td>
+              <td>传统 CS 兜底很合适，建议主轮交。</td>
+            </tr>
+            <tr>
+              <td class="program">CUHK MSc Computer Science</td>
+              <td><span class="tag">传统 CS</span>港三里学费最低的传统 CS 兜底。</td>
+              <td>全日制 HK$264,000；兼读 HK$228,800</td>
+              <td>全日制 1 年；兼读 2 年</td>
+              <td>TOEFL iBT 79；或 IELTS 6.5；或 GMAT Verbal 21/78</td>
+              <td>官网尚未放 27Fall；参考上一届：1/31 截止。</td>
+              <td>性价比最高，11-12 月交更稳。</td>
+            </tr>
+            <tr>
+              <td class="program">HKUST MSc Information Technology</td>
+              <td><span class="tag">传统 CS</span>科大没有同名 MSc CS，MSc IT 是 CSE 下最接近传统 CS 的项目。</td>
+              <td>全日制 HK$300,000；兼读 HK$260,000</td>
+              <td>全日制 1 年；兼读 2 年</td>
+              <td>TOEFL iBT 80/4.5 口径；或 IELTS 6.5 且单项 5.5</td>
+              <td>官网尚未放 27Fall；参考上一届：11/1、1/1、3/1 三轮。</td>
+              <td>和 HKUST AI 同步 11 月第一轮提交。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="course-detail" class="view view-program">
+      <div class="section-title">
+        <h2>项目课程明细</h2>
+        <div class="note">课程每年可能调整；中文为便于阅读的规划译名，非学校官方中文名；英文原名保留在括号中方便对照官网。</div>
+      </div>
+
+      <div class="course-layout">
+        <div class="programs">
+        <article class="program-panel is-active" id="hkust-ai">
+          <div class="program-head">
+            <div class="summary-name">HKUST MSc Artificial Intelligence <span class="tag hot">AI</span></div>
+            <div class="summary-meta"><span>HK$400,000</span><span>全日制 1 年</span><span>30 学分</span></div>
+          </div>
+          <div class="detail-body">
+            <div class="fact-list">
+              <div class="fact"><span>课程结构</span><strong>12 学分核心 + 12 学分选修 + 6 学分综合项目</strong></div>
+              <div class="fact"><span>申请时间参考</span><strong>27Fall 未公布；参考上一届 11/1、1/1、3/1</strong></div>
+              <div class="fact"><span>语言</span><strong>IELTS 6.5 且单项 5.5；或 TOEFL 达学校要求</strong></div>
+            </div>
+            <div>
+              <div class="course-grid">
+                <div class="course-box">
+                  <h3>核心课程</h3>
+                  <ul>
+                    <li>ARIN 5101 人工智能高级 Python 编程<span class="en">ARIN 5101 Advanced Python Programming for Artificial Intelligence</span></li>
+                    <li>ARIN 5102 人工智能基础<span class="en">ARIN 5102 Foundations of Artificial Intelligence</span></li>
+                    <li>ARIN 5103 机器学习基础<span class="en">ARIN 5103 Foundations of Machine Learning</span></li>
+                    <li>ARIN 5104 人工智能伦理<span class="en">ARIN 5104 Artificial Intelligence Ethics</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>选修课程</h3>
+                  <ul>
+                    <li>ARIN 5201 面向计算机视觉的机器学习<span class="en">ARIN 5201 Machine Learning for Computer Vision</span></li>
+                    <li>ARIN 5202 面向自然语言处理的机器学习<span class="en">ARIN 5202 Machine Learning for Natural Language Processing</span></li>
+                    <li>ARIN 5203 基础模型与生成式人工智能<span class="en">ARIN 5203 Foundation Models and Generative Artificial Intelligence</span></li>
+                    <li>ARIN 5204 强化学习<span class="en">ARIN 5204 Reinforcement Learning</span></li>
+                    <li>ARIN 5301 人机交互<span class="en">ARIN 5301 Human-Computer Interaction</span></li>
+                    <li>ARIN 5302 医学图像分析<span class="en">ARIN 5302 Medical Image Analysis</span></li>
+                    <li>ARIN 5303 网络安全中的人工智能<span class="en">ARIN 5303 Artificial Intelligence in Cybersecurity</span></li>
+                    <li>ARIN 5304 医疗健康中的人工智能<span class="en">ARIN 5304 Artificial Intelligence in Healthcare</span></li>
+                    <li>ARIN 5305 软件工程中的人工智能<span class="en">ARIN 5305 Artificial Intelligence in Software Engineering</span></li>
+                    <li>ARIN 6000 专题课程<span class="en">ARIN 6000 Special Topics</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>项目课程</h3>
+                  <ul>
+                    <li>ARIN 6900 综合项目<span class="en">ARIN 6900 Capstone Project</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="source-list">
+                <a href="https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-ai" target="_blank" rel="noreferrer">项目页</a>
+                <a href="https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-ai/course-list" target="_blank" rel="noreferrer">课程页</a>
+                <a href="https://prog-crs.hkust.edu.hk/pgprog/2026-27/msc-ai" target="_blank" rel="noreferrer">项目目录</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="program-panel" id="hku-ai">
+          <div class="program-head">
+            <div class="summary-name">HKU MSc Artificial Intelligence <span class="tag hot">AI</span></div>
+            <div class="summary-meta"><span>HK$390,000</span><span>全日制 1.5 年</span><span>72 学分</span></div>
+          </div>
+          <div class="detail-body">
+            <div class="fact-list">
+              <div class="fact"><span>课程结构</span><strong>42 学分必修 + 18 学分方向选修 + 12 学分综合项目</strong></div>
+              <div class="fact"><span>申请时间参考</span><strong>27Fall 未公布；参考上一届 9/22 开放、12/1 主轮、2/9 clearing</strong></div>
+              <div class="fact"><span>语言</span><strong>TOEFL iBT 80；或 IELTS 6.0 且单项 5.5</strong></div>
+            </div>
+            <div>
+              <div class="course-grid">
+                <div class="course-box">
+                  <h3>必修课程</h3>
+                  <ul>
+                    <li>ARIN7001 人工智能基础<span class="en">ARIN7001 Foundations of Artificial Intelligence</span></li>
+                    <li>ARIN7011 人工智能优化方法<span class="en">ARIN7011 Optimization in Artificial Intelligence</span></li>
+                    <li>ARIN7013 人工智能数值方法<span class="en">ARIN7013 Numerical Methods in Artificial Intelligence</span></li>
+                    <li>ARIN7101 人工智能统计学<span class="en">ARIN7101 Statistics in Artificial Intelligence</span></li>
+                    <li>ARIN7102 应用数据挖掘与文本分析<span class="en">ARIN7102 Applied Data Mining and Text Analytics</span></li>
+                    <li>COMP7404 计算智能与机器学习<span class="en">COMP7404 Computational Intelligence and Machine Learning</span></li>
+                    <li>DASC7606 深度学习<span class="en">DASC7606 Deep Learning</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>数学 / 统计 / 数据选修</h3>
+                  <ul>
+                    <li>ARIN7014 高级数值分析专题<span class="en">ARIN7014 Topics in Advanced Numerical Analysis</span></li>
+                    <li>ARIN7015 人工智能与机器学习专题<span class="en">ARIN7015 Topics in Artificial Intelligence and Machine Learning</span></li>
+                    <li>MATH7224 高级概率论专题<span class="en">MATH7224 Topics in Advanced Probability Theory</span></li>
+                    <li>MATH7502 应用离散数学专题<span class="en">MATH7502 Topics in Applied Discrete Mathematics</span></li>
+                    <li>MATH7503 高级优化专题<span class="en">MATH7503 Topics in Advanced Optimization</span></li>
+                    <li>STAT6011 计算统计与贝叶斯学习<span class="en">STAT6011 Computational Statistics and Bayesian Learning</span></li>
+                    <li>STAT7008 数据科学编程<span class="en">STAT7008 Programming for Data Science</span></li>
+                    <li>STAT8020 量化策略与算法交易<span class="en">STAT8020 Quantitative Strategies and Algorithmic Trading</span></li>
+                    <li>STAT8307 自然语言处理与文本分析<span class="en">STAT8307 Natural Language Processing and Text Analytics</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>AI / CS 应用选修</h3>
+                  <ul>
+                    <li>COMP7308 无人系统导论<span class="en">COMP7308 Introduction to Unmanned Systems</span></li>
+                    <li>COMP7309 量子计算与人工智能<span class="en">COMP7309 Quantum Computing and Artificial Intelligence</span></li>
+                    <li>COMP7409 交易与金融中的机器学习<span class="en">COMP7409 Machine Learning in Trading and Finance</span></li>
+                    <li>COMP7502 图像处理与计算机视觉<span class="en">COMP7502 Image Processing and Computer Vision</span></li>
+                    <li>ARIN7017 人工智能与数据科学法律议题<span class="en">ARIN7017 Legal Issues in Artificial Intelligence and Data Science</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>综合项目</h3>
+                  <ul>
+                    <li>ARIN7600 人工智能项目<span class="en">ARIN7600 Artificial Intelligence Project</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="source-list">
+                <a href="https://www.mscai.hku.hk/programme/" target="_blank" rel="noreferrer">项目页</a>
+                <a href="https://www.mscai.hku.hk/curriculum/" target="_blank" rel="noreferrer">课程页</a>
+                <a href="https://www.mscai.hku.hk/admissions/" target="_blank" rel="noreferrer">申请页</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="program-panel" id="cuhk-ai">
+          <div class="program-head">
+            <div class="summary-name">CUHK MSc Artificial Intelligence <span class="tag hot">AI</span></div>
+            <div class="summary-meta"><span>HK$380,000</span><span>全日制 1.5 年</span><span>27 学分</span></div>
+          </div>
+          <div class="detail-body">
+            <div class="fact-list">
+              <div class="fact"><span>课程结构</span><strong>10 学分必修 + 6 学分核心选修 + 至少 11/12 学分选修或项目</strong></div>
+              <div class="fact"><span>申请时间参考</span><strong>27Fall 未公布；参考上一届 10/6、11/17、12/29、2/26</strong></div>
+              <div class="fact"><span>语言</span><strong>TOEFL iBT 79；或 IELTS 6.5；或 GMAT Verbal 21/78</strong></div>
+            </div>
+            <div>
+              <div class="course-grid">
+                <div class="course-box">
+                  <h3>必修课程</h3>
+                  <ul>
+                    <li>AIMS5701 人工智能基础<span class="en">AIMS5701 Fundamentals in Artificial Intelligence</span></li>
+                    <li>AIMS5702 人工智能实践<span class="en">AIMS5702 Artificial Intelligence in Practice</span></li>
+                    <li>AIMS5703 人工智能新兴技术<span class="en">AIMS5703 Emerging Technologies in Artificial Intelligence</span></li>
+                    <li>AIMS5704 机器学习理论<span class="en">AIMS5704 Machine Learning Theory</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>核心选修课程</h3>
+                  <ul>
+                    <li>AIMS5710 深度学习基础与理论<span class="en">AIMS5710 Deep Learning Fundamentals and Theories</span></li>
+                    <li>AIMS5720 计算机视觉与模式识别<span class="en">AIMS5720 Computer Vision and Pattern Recognition</span></li>
+                    <li>AIMS5730 自然语言处理<span class="en">AIMS5730 Natural Language Processing</span></li>
+                    <li>AIMS5740 生成式人工智能<span class="en">AIMS5740 Generative Artificial Intelligence</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>理论 / 系统方向</h3>
+                  <ul>
+                    <li>AIST5020 可信人工智能<span class="en">AIST5020 Trustworthy Artificial Intelligence</span></li>
+                    <li>CMSC5743 深度神经网络高效计算<span class="en">CMSC5743 Efficient Computing of Deep Neural Networks</span></li>
+                    <li>IERG5050 AI 基础模型、系统与应用<span class="en">IERG5050 AI Foundation Models, Systems and Applications</span></li>
+                    <li>IERG5130 面向机器学习的概率模型与推断算法<span class="en">IERG5130 Probabilistic Models and Inference Algorithms for Machine Learning</span></li>
+                    <li>IERG5350 强化学习<span class="en">IERG5350 Reinforcement Learning</span></li>
+                    <li>IERG5460 多模态机器学习<span class="en">IERG5460 Multimodal Machine Learning</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>应用方向</h3>
+                  <ul>
+                    <li>AIMS5770 人工智能高级专题（一）<span class="en">AIMS5770 Advanced Topics in Artificial Intelligence (I)</span></li>
+                    <li>AIMS5771 人工智能高级专题（二）<span class="en">AIMS5771 Advanced Topics in Artificial Intelligence (II)</span></li>
+                    <li>CSCI5660 生命科学人工智能高级专题<span class="en">CSCI5660 Advanced Topics of AI for Life Sciences</span></li>
+                    <li>ELEG5600 智能机器人高级感知<span class="en">ELEG5600 Advanced Perception for Intelligent Robotics</span></li>
+                    <li>ELEG5757 智能可穿戴电子<span class="en">ELEG5757 Intelligent Wearable Electronics</span></li>
+                    <li>ELEG5762 类脑计算的神经形态硬件<span class="en">ELEG5762 Neuromorphic Hardware for Brain-like Computation</span></li>
+                    <li>ELEG5764 人工智能集成电路设计<span class="en">ELEG5764 Artificial Intelligence IC Design</span></li>
+                    <li>ELEG5766 医学图像分析中的人工智能<span class="en">ELEG5766 AI in Medical Image Analysis</span></li>
+                    <li>FTEC5660 商业与金融科技中的智能体人工智能<span class="en">FTEC5660 Agentic Artificial Intelligence for Business and FinTech</span></li>
+                    <li>FTEC5680 金融科技中的人工智能应用<span class="en">FTEC5680 AI Applications in FinTech</span></li>
+                    <li>IERG5230 物联网系统算法与实现<span class="en">IERG5230 Algorithms and Realization of Internet of Things Systems</span></li>
+                    <li>IERG5250 边缘人工智能及应用<span class="en">IERG5250 Edge AI and Applications</span></li>
+                    <li>IERG5450 科学智能<span class="en">IERG5450 AI for Science</span></li>
+                    <li>IERG5670 计算成像系统与算法<span class="en">IERG5670 Computational Imaging Systems and Algorithms</span></li>
+                    <li>ROSE5760 机器人学习<span class="en">ROSE5760 Robot Learning</span></li>
+                    <li>SEEM5330 语音与语言处理<span class="en">SEEM5330 Speech and Language Processing</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>数据分析方向</h3>
+                  <ul>
+                    <li>ENGG5103 数据挖掘技术<span class="en">ENGG5103 Techniques for Data Mining</span></li>
+                    <li>ENGG5108 大数据分析<span class="en">ENGG5108 Big Data Analytics</span></li>
+                    <li>FTEC5580 金融科技数据分析<span class="en">FTEC5580 Data Analytics for Financial Technology</span></li>
+                    <li>IEMS5723 社交媒体分析<span class="en">IEMS5723 Social Media Analytics</span></li>
+                    <li>IEMS5730 大数据系统与信息处理<span class="en">IEMS5730 Big Data Systems and Information Processing</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>实践 / 项目方向</h3>
+                  <ul>
+                    <li>AIMS5760 AI 创新技术商业化<span class="en">AIMS5760 Technology Commercialization of AI Innovations</span></li>
+                    <li>AIMS5761 从商业计划到可投资 AI 创业项目<span class="en">AIMS5761 From Business Plan to Investable AI Ventures</span></li>
+                    <li>AIMS5780 人工智能实习<span class="en">AIMS5780 Artificial Intelligence Internship</span></li>
+                    <li>AIMS5790 人工智能项目 I<span class="en">AIMS5790 Artificial Intelligence Project I</span></li>
+                    <li>AIMS5791 人工智能项目 II<span class="en">AIMS5791 Artificial Intelligence Project II</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="source-list">
+                <a href="https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence" target="_blank" rel="noreferrer">研究生院项目页</a>
+                <a href="https://mscai.erg.cuhk.edu.hk/course-list-and-descriptions" target="_blank" rel="noreferrer">课程页</a>
+                <a href="https://www.gs.cuhk.edu.hk/admissions/requirements" target="_blank" rel="noreferrer">语言要求</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="program-panel" id="hkustgz-dcai">
+          <div class="program-head">
+            <div class="summary-name">HKUST(GZ) MSc Data-Centric AI Technology <span class="tag hot">AI</span></div>
+            <div class="summary-meta"><span>RMB 398,000</span><span>全日制 2 年</span><span>39 学分</span></div>
+          </div>
+          <div class="detail-body">
+            <div class="fact-list">
+              <div class="fact"><span>课程结构</span><strong>4 学分必修 + 21 学分选修 + 6 学分项目 + 8 学分实习</strong></div>
+              <div class="fact"><span>申请时间参考</span><strong>27Fall 未公布；上一届约 7 月开放，滚动录取</strong></div>
+              <div class="fact"><span>语言</span><strong>参考港科广 FYTGS：IELTS 6.5 且单项 5.5；或 TOEFL 达学校要求</strong></div>
+            </div>
+            <div>
+              <div class="course-grid">
+                <div class="course-box">
+                  <h3>必修课程</h3>
+                  <ul>
+                    <li>DSAA 6010 行业圆桌<span class="en">DSAA 6010 Industry Round Table</span></li>
+                    <li>DSAA 6100 实践实验课<span class="en">DSAA 6100 Practical Lab Course</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>选修课程</h3>
+                  <ul>
+                    <li>DSA 开设的任意研究生选修课<span class="en">Any postgraduate elective courses offered by DSA</span></li>
+                    <li>每届入学开始时公布的其他港科广选修课<span class="en">Other HKUST(GZ) electives announced at the beginning of each intake</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>独立项目</h3>
+                  <ul>
+                    <li>DSAA 6800 独立项目<span class="en">DSAA 6800 Independent Project</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>行业实习</h3>
+                  <ul>
+                    <li>DSAA 6920 行业实习 I<span class="en">DSAA 6920 Industry Internship I</span></li>
+                    <li>DSAA 6921 行业实习 II<span class="en">DSAA 6921 Industry Internship II</span></li>
+                    <li>DSAA 6922 行业实习 III<span class="en">DSAA 6922 Industry Internship III</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="source-list">
+                <a href="https://fytgs.hkust-gz.edu.cn/programs/data-centric-artificial-intelligence-technology-4" target="_blank" rel="noreferrer">项目页</a>
+                <a href="https://fytgs.hkust-gz.edu.cn/admissions/before-submitting-an-application/admission-requirements" target="_blank" rel="noreferrer">语言要求</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="program-panel" id="hku-cs">
+          <div class="program-head">
+            <div class="summary-name">HKU MSc Computer Science <span class="tag">传统 CS</span></div>
+            <div class="summary-meta"><span>HK$334,800 / HK$375,000</span><span>全日制 1 年</span><span>按方向选课</span></div>
+          </div>
+          <div class="detail-body">
+            <div class="fact-list">
+              <div class="fact"><span>课程结构</span><strong>按方向 / 课程组选课，每门通常 6 学分；项目 / 实践课为 12 学分</strong></div>
+              <div class="fact"><span>申请时间参考</span><strong>27Fall 未公布；参考上一届 12/1 主轮、4/30 clearing</strong></div>
+              <div class="fact"><span>语言</span><strong>TOEFL iBT 80；或 IELTS 6.0 且单项 5.5</strong></div>
+            </div>
+            <div>
+              <div class="course-grid">
+                <div class="course-box">
+                  <h3>AI 与去中心化技术 / AI 相关</h3>
+                  <ul>
+                    <li>COMP7404 计算智能与机器学习<span class="en">COMP7404 Computational Intelligence and Machine Learning</span></li>
+                    <li>COMP7409 交易与金融中的机器学习<span class="en">COMP7409 Machine Learning in Trading and Finance</span></li>
+                    <li>COMP7607 自然语言处理<span class="en">COMP7607 Natural Language Processing</span></li>
+                    <li>COMP7608 大语言模型<span class="en">COMP7608 Large Language Models</span></li>
+                    <li>COMP7611 人工智能系统安全与隐私<span class="en">COMP7611 Security and Privacy in AI Systems</span></li>
+                    <li>COMP7809 人工智能专题<span class="en">COMP7809 Topic in Artificial Intelligence</span></li>
+                    <li>FITE7414 金融服务中的生成式人工智能<span class="en">FITE7414 Generative AI in Financial Services</span></li>
+                    <li>COMP7310 智能物联网<span class="en">COMP7310 Artificial Intelligence of Things</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>网络安全</h3>
+                  <ul>
+                    <li>COMP7901 数字财产法律保护<span class="en">COMP7901 Legal Protection of Digital Property</span></li>
+                    <li>COMP7903 数字调查与取证<span class="en">COMP7903 Digital Investigation and Forensics</span></li>
+                    <li>COMP7904 信息安全：攻击与防御<span class="en">COMP7904 Information Security: Attacks and Defense</span></li>
+                    <li>COMP7905 逆向工程与恶意软件分析<span class="en">COMP7905 Reverse Engineering and Malware Analysis</span></li>
+                    <li>COMP7906 网络安全导论<span class="en">COMP7906 Introduction to Cyber Security</span></li>
+                    <li>FITE7410 金融欺诈分析<span class="en">FITE7410 Financial Fraud Analytics</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>金融计算 / Web3</h3>
+                  <ul>
+                    <li>COMP7103 数据挖掘<span class="en">COMP7103 Data Mining</span></li>
+                    <li>COMP7408 分布式账本与区块链技术<span class="en">COMP7408 Distributed Ledger and Blockchain Technology</span></li>
+                    <li>COMP7412 Web3 银行业：元宇宙、DeFi、NFT 及更多<span class="en">COMP7412 Banking in Web3 - Metaverse, DeFi, NFTs and Beyond</span></li>
+                    <li>COMP7415 掌握市场：金融分析与算法交易<span class="en">COMP7415 Mastering the Markets: Financial Analytics and Algorithmic Trading</span></li>
+                    <li>COMP7416 金融科技与数字货币<span class="en">COMP7416 FinTech and Digital Currencies</span></li>
+                    <li>COMP7802 金融计算导论<span class="en">COMP7802 Introduction to Financial Computing</span></li>
+                    <li>FITE7405 计算金融技术<span class="en">FITE7405 Techniques in Computational Finance</span></li>
+                    <li>FITE7406 量化金融软件开发<span class="en">FITE7406 Software Development for Quantitative Finance</span></li>
+                    <li>FITE7411 金融监管科技<span class="en">FITE7411 RegTech in Finance</span></li>
+                    <li>FITE7413 智能银行与创新金融<span class="en">FITE7413 Smart Banking and Innovative Finance</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>多媒体 / 人机交互 / 系统 / 通用</h3>
+                  <ul>
+                    <li>COMP7104 高级数据库系统<span class="en">COMP7104 Advanced Database Systems</span></li>
+                    <li>COMP7105 数据科学高级专题<span class="en">COMP7105 Advanced Topics in Data Science</span></li>
+                    <li>COMP7106 大数据管理<span class="en">COMP7106 Big Data Management</span></li>
+                    <li>COMP7107 复杂数据类型管理<span class="en">COMP7107 Management of Complex Data Types</span></li>
+                    <li>COMP7108 网络数据分析<span class="en">COMP7108 Network Data Analytics</span></li>
+                    <li>COMP7201 UML 企业应用分析与设计<span class="en">COMP7201 Analysis and Design of Enterprise Applications in UML</span></li>
+                    <li>COMP7305 集群与云计算<span class="en">COMP7305 Cluster and Cloud Computing</span></li>
+                    <li>COMP7308 无人系统导论<span class="en">COMP7308 Introduction to Unmanned Systems</span></li>
+                    <li>COMP7309 量子计算与人工智能<span class="en">COMP7309 Quantum Computing and Artificial Intelligence</span></li>
+                    <li>COMP7311 人工智能与数据科学法律议题<span class="en">COMP7311 Legal Issues in Artificial Intelligence and Data Science</span></li>
+                    <li>COMP7502 图像处理与计算机视觉<span class="en">COMP7502 Image Processing and Computer Vision</span></li>
+                    <li>COMP7503 多媒体技术<span class="en">COMP7503 Multimedia Technologies</span></li>
+                    <li>COMP7504 模式识别及应用<span class="en">COMP7504 Pattern Recognition and Applications</span></li>
+                    <li>COMP7505 用户界面设计与开发<span class="en">COMP7505 User Interface Design and Development</span></li>
+                    <li>COMP7506 智能手机应用开发<span class="en">COMP7506 Smart Phone Apps Development</span></li>
+                    <li>COMP7507 可视化与可视分析<span class="en">COMP7507 Visualization and Visual Analytics</span></li>
+                    <li>COMP7508 数据驱动计算机动画<span class="en">COMP7508 Data-driven Computer Animation</span></li>
+                    <li>COMP7602 生物信息学导论<span class="en">COMP7602 Introduction to Bioinformatics</span></li>
+                    <li>COMP7604 游戏设计与开发<span class="en">COMP7604 Game Design and Development</span></li>
+                    <li>COMP7705 项目<span class="en">COMP7705 Project</span></li>
+                    <li>COMP7706 计算技术实践<span class="en">COMP7706 Computing Technology Practicum</span></li>
+                    <li>COMP7801 计算机科学专题<span class="en">COMP7801 Topic in Computer Science</span></li>
+                    <li>COMP7805 计算机网络与系统专题<span class="en">COMP7805 Topic in Computer Network and Systems</span></li>
+                    <li>COMP7807 多媒体计算专题<span class="en">COMP7807 Topic in Multimedia Computing</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="source-list">
+                <a href="https://www.msc-cs.hku.hk/Admission/Fees" target="_blank" rel="noreferrer">学费页</a>
+                <a href="https://www.msc-cs.hku.hk/Admission/Requirements" target="_blank" rel="noreferrer">语言/要求</a>
+                <a href="https://www.msc-cs.hku.hk/Curriculum/Courses" target="_blank" rel="noreferrer">课程页</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="program-panel" id="cuhk-cs">
+          <div class="program-head">
+            <div class="summary-name">CUHK MSc Computer Science <span class="tag">传统 CS</span></div>
+            <div class="summary-meta"><span>HK$264,000</span><span>全日制 1 年</span><span>24 学分</span></div>
+          </div>
+          <div class="detail-body">
+            <div class="fact-list">
+              <div class="fact"><span>课程结构</span><strong>最低 24 学分；官方 MSc 页面列晚间课程清单，另有日间课程清单</strong></div>
+              <div class="fact"><span>申请时间参考</span><strong>27Fall 未公布；参考上一届 1/31 截止</strong></div>
+              <div class="fact"><span>语言</span><strong>TOEFL iBT 79；或 IELTS 6.5；或 GMAT Verbal 21/78</strong></div>
+            </div>
+            <div>
+              <div class="course-grid">
+                <div class="course-box">
+                  <h3>晚间课程清单</h3>
+                  <ul>
+                    <li>CMSC5702 并行 / 分布式系统高级专题<span class="en">CMSC5702 Advanced Topics in Parallel / Distributed Systems</span></li>
+                    <li>CMSC5707 人工智能高级专题<span class="en">CMSC5707 Advanced Topics in Artificial Intelligence</span></li>
+                    <li>CMSC5711 图像处理与计算机视觉<span class="en">CMSC5711 Image Processing and Computer Vision</span></li>
+                    <li>CMSC5713 IT 项目管理<span class="en">CMSC5713 IT Project Management</span></li>
+                    <li>CMSC5718 计算金融导论<span class="en">CMSC5718 Introduction to Computational Finance</span></li>
+                    <li>CMSC5719 研讨课<span class="en">CMSC5719 Seminar</span></li>
+                    <li>CMSC5720 项目 I<span class="en">CMSC5720 Project I</span></li>
+                    <li>CMSC5721 项目 II<span class="en">CMSC5721 Project II</span></li>
+                    <li>CMSC5724 数据挖掘与知识发现<span class="en">CMSC5724 Data Mining and Knowledge Discovery</span></li>
+                    <li>CMSC5726 计算机与网络安全<span class="en">CMSC5726 Computer and Network Security</span></li>
+                    <li>CMSC5727 计算机游戏软件制作<span class="en">CMSC5727 Computer Game Software Production</span></li>
+                    <li>CMSC5728 决策分析与博弈论<span class="en">CMSC5728 Decision Analysis &amp; Game Theory</span></li>
+                    <li>CMSC5730 IT 创业与市场营销<span class="en">CMSC5730 IT Entrepreneurship and Marketing</span></li>
+                    <li>CMSC5735 云计算高级专题<span class="en">CMSC5735 Advanced Topics in Cloud Computing</span></li>
+                    <li>CMSC5743 深度神经网络高效计算<span class="en">CMSC5743 Efficient Computing of Deep Neural Networks</span></li>
+                    <li>CMSC5744 实习<span class="en">CMSC5744 Internship</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>适合南大 CS 背景重点看的课</h3>
+                  <ul>
+                    <li>人工智能高级专题<span class="en">Advanced Topics in Artificial Intelligence</span></li>
+                    <li>图像处理与计算机视觉<span class="en">Image Processing and Computer Vision</span></li>
+                    <li>数据挖掘与知识发现<span class="en">Data Mining and Knowledge Discovery</span></li>
+                    <li>计算机与网络安全<span class="en">Computer and Network Security</span></li>
+                    <li>云计算高级专题<span class="en">Advanced Topics in Cloud Computing</span></li>
+                    <li>深度神经网络高效计算<span class="en">Efficient Computing of Deep Neural Networks</span></li>
+                    <li>项目 / 实习<span class="en">Project / Internship</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="source-list">
+                <a href="https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science" target="_blank" rel="noreferrer">研究生院项目页</a>
+                <a href="https://msc.cse.cuhk.edu.hk/?lang=en&amp;page_id=166" target="_blank" rel="noreferrer">课程页</a>
+                <a href="https://www.gs.cuhk.edu.hk/admissions/requirements" target="_blank" rel="noreferrer">语言要求</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="program-panel" id="hkust-it">
+          <div class="program-head">
+            <div class="summary-name">HKUST MSc Information Technology <span class="tag">传统 CS</span></div>
+            <div class="summary-meta"><span>HK$300,000</span><span>全日制 1 年</span><span>30 学分</span></div>
+          </div>
+          <div class="detail-body">
+            <div class="fact-list">
+              <div class="fact"><span>课程结构</span><strong>至少 30 学分 CSIT 课程；最多可经批准选 3 学分大数据科技硕士课程</strong></div>
+              <div class="fact"><span>申请时间参考</span><strong>27Fall 未公布；参考上一届 11/1、1/1、3/1</strong></div>
+              <div class="fact"><span>语言</span><strong>IELTS 6.5 且单项 5.5；或 TOEFL 达学校要求</strong></div>
+            </div>
+            <div>
+              <div class="course-grid">
+                <div class="course-box">
+                  <h3>2025-26 秋季学期开课</h3>
+                  <ul>
+                    <li>CSIT 5100 可靠软件系统工程<span class="en">CSIT 5100 Engineering Reliable Software Systems</span></li>
+                    <li>CSIT 5210 数据挖掘与知识发现<span class="en">CSIT 5210 Data Mining and Knowledge Discovery</span></li>
+                    <li>CSIT 5500 高级算法<span class="en">CSIT 5500 Advanced Algorithms</span></li>
+                    <li>CSIT 5610 计算机网络：互联网视角<span class="en">CSIT 5610 Computer Networks: An Internet Perspective</span></li>
+                    <li>CSIT 5710 密码学<span class="en">CSIT 5710 Cryptography</span></li>
+                    <li>CSIT 5730 网络安全原理<span class="en">CSIT 5730 Principles of Cybersecurity</span></li>
+                    <li>CSIT 5760 区块链与智能合约<span class="en">CSIT 5760 Blockchain and Smart Contracts</span></li>
+                    <li>CSIT 5910 机器学习<span class="en">CSIT 5910 Machine Learning</span></li>
+                  </ul>
+                </div>
+                <div class="course-box">
+                  <h3>2025-26 春季学期开课</h3>
+                  <ul>
+                    <li>CSIT 5520 自然语言处理<span class="en">CSIT 5520 Natural Language Processing</span></li>
+                    <li>CSIT 5530 理解大语言模型<span class="en">CSIT 5530 Understanding Large Language Models</span></li>
+                    <li>CSIT 5740 软件安全导论<span class="en">CSIT 5740 Introduction to Software Security</span></li>
+                    <li>CSIT 5900 人工智能<span class="en">CSIT 5900 Artificial Intelligence</span></li>
+                    <li>CSIT 5920 面向工程专业人士的金融科技<span class="en">CSIT 5920 Financial Technology for Engineering Professionals</span></li>
+                    <li>CSIT 5930 搜索引擎及应用<span class="en">CSIT 5930 Search Engines and Applications</span></li>
+                    <li>CSIT 5970 高级云计算<span class="en">CSIT 5970 Advanced Cloud Computing</span></li>
+                    <li>CSIT 6000T 数字取证：技术视角<span class="en">CSIT 6000T Digital Forensics - A Technical Perspective</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="source-list">
+                <a href="https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it" target="_blank" rel="noreferrer">项目页</a>
+                <a href="https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it/course-schedule" target="_blank" rel="noreferrer">课程表</a>
+                <a href="https://prog-crs.hkust.edu.hk/pgprog/2026-27/msc-it" target="_blank" rel="noreferrer">项目目录</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="callout view view-home is-active">
+      <strong>按“考研兜底”排序：</strong>
+      CUHK MSc CS、HKUST MSc IT、HKU MSc CS 是传统 CS 兜底主力；HKUST MSc AI、CUHK MSc AI、HKU MSc AI 是 AI 方向加申；HKUST(GZ) DCAI 学制更长、实践/实习更重，适合能接受广州校区和 2 年周期的方案。
+    </section>
+
+    <footer class="view view-home is-active">
+      本页为申请规划对照，不替代学校官网、录取通知书或签证/学费最终文件。提交前请逐项复核 2027/28 intake 页面。
+    </footer>
+    </div>
+  </main>
+  <script>
+    (() => {
+      const views = Array.from(document.querySelectorAll(".view"));
+      const panels = Array.from(document.querySelectorAll(".program-panel"));
+      const links = Array.from(document.querySelectorAll(".nav-link"));
+      const pageLinks = Array.from(document.querySelectorAll(".page-link"));
+      const navToggle = document.querySelector(".nav-toggle");
+      const backdrop = document.querySelector(".nav-backdrop");
+      const firstId = panels[0]?.id;
+      let currentProgramId = firstId;
+
+      function setNavOpen(open) {
+        document.body.classList.toggle("nav-open", open);
+        navToggle?.setAttribute("aria-expanded", open ? "true" : "false");
+        navToggle?.setAttribute("aria-label", open ? "收起导航" : "展开导航");
+      }
+
+      function setPageState(viewName) {
+        views.forEach((view) => {
+          view.classList.toggle("is-active", view.classList.contains(`view-${viewName}`));
+        });
+        pageLinks.forEach((link) => {
+          const isActive = link.dataset.viewTarget === viewName;
+          link.classList.toggle("active", isActive);
+          if (isActive) {
+            link.setAttribute("aria-current", "page");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+        links.forEach((link) => {
+          const isActive = viewName === "program" && link.dataset.programTarget === currentProgramId;
+          link.classList.toggle("active", isActive);
+          if (isActive) {
+            link.setAttribute("aria-current", "true");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+      }
+
+      function activateProgram(id) {
+        const targetId = panels.some((panel) => panel.id === id) ? id : firstId;
+        currentProgramId = targetId;
+        panels.forEach((panel) => {
+          panel.classList.toggle("is-active", panel.id === targetId);
+        });
+      }
+
+      function showView(viewName, hash = `#${viewName}`) {
+        const targetView = ["home", "overview", "program"].includes(viewName) ? viewName : "home";
+        if (targetView === "program") {
+          activateProgram(currentProgramId);
+        }
+        setPageState(targetView);
+        if (location.hash !== hash) {
+          history.replaceState(null, "", hash);
+        }
+        window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+        requestAnimationFrame(() => window.scrollTo(0, 0));
+      }
+
+      function showProgram(id, updateHash = true) {
+        activateProgram(id);
+        setPageState("program");
+        if (updateHash && location.hash !== `#${currentProgramId}`) {
+          history.replaceState(null, "", `#${currentProgramId}`);
+        }
+        window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+        requestAnimationFrame(() => window.scrollTo(0, 0));
+      }
+
+      function routeFromHash() {
+        const hash = location.hash.slice(1);
+        if (!hash || hash === "top" || hash === "home") {
+          showView("home", "#home");
+          return;
+        }
+        if (hash === "overview") {
+          showView("overview", "#overview");
+          return;
+        }
+        if (hash === "course-detail") {
+          showProgram(currentProgramId || firstId, false);
+          history.replaceState(null, "", "#course-detail");
+          return;
+        }
+        if (panels.some((panel) => panel.id === hash)) {
+          showProgram(hash, false);
+          return;
+        }
+        showView("home", "#home");
+      }
+
+      links.forEach((link) => {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          showProgram(link.dataset.programTarget || link.getAttribute("href").slice(1));
+          setNavOpen(false);
+        });
+      });
+
+      pageLinks.forEach((link) => {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          const viewName = link.dataset.viewTarget || "home";
+          if (viewName === "program") {
+            showProgram(currentProgramId || firstId);
+          } else {
+            showView(viewName, link.getAttribute("href"));
+          }
+          setNavOpen(false);
+        });
+      });
+
+      navToggle?.addEventListener("click", () => {
+        setNavOpen(!document.body.classList.contains("nav-open"));
+      });
+
+      backdrop?.addEventListener("click", () => {
+        setNavOpen(false);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          setNavOpen(false);
+        }
+      });
+
+      window.addEventListener("hashchange", () => {
+        routeFromHash();
+      });
+
+      routeFromHash();
+      setNavOpen(false);
+    })();
+  </script>
+</body>
+</html>
